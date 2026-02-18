@@ -1,0 +1,8 @@
+
+{
+  "name": "Avatar Engine",
+  "description": "An immersive AI character platform where you can create, customize, and converse with living digital entities. Features image generation, voice messages, and deep personality-driven chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
